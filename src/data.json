@@ -1,0 +1,289 @@
+{
+  "name": "Karishma Rajput",
+  "title": "Full Stack Developer",
+  "location": "Mumbai, India",
+  "email": "karrajput3948@gmail.com",
+  "phone": "+91 96195 46598",
+  "github": "https://github.com/karishmarajput",
+  "linkedin": "https://www.linkedin.com/in/karishma-rajput-598105142/",
+  "tagline": "Turning ideas into clean, scalable web experiences.",
+  "about": "Full Stack Developer with 2 years of production experience designing and shipping scalable web applications using Node.js, Angular, .NET, and PostgreSQL. I've delivered 70–80% API performance gains and authored an IEEE-published research paper. Strong in clean architecture, end-to-end feature ownership, testing, and cross-functional collaboration in Agile teams.",
+
+  "stats": [
+    { "n": "2",    "label": "Years shipping production code" },
+    { "n": "70–80%","label": "API response-time reduction" },
+    { "n": "94%",   "label": "ML moderation accuracy (KindNet)" },
+    { "n": "1",     "label": "Paper published in IEEE" }
+  ],
+
+  "spellbook": [
+    {
+      "tier": "Frontend",
+      "muggle": "Frontend frameworks & UI",
+      "spells": ["Angular", "React", "RxJS", "TypeScript", "HTML", "CSS"]
+    },
+    {
+      "tier": "Backend",
+      "muggle": "Backend & APIs",
+      "spells": ["Node.js", "Express", ".NET", "C#", "REST APIs", "Microservices"]
+    },
+    {
+      "tier": "Databases & Data",
+      "muggle": "Databases & messaging",
+      "spells": ["PostgreSQL", "MongoDB", "InfluxDB", "RabbitMQ", "SQL"]
+    },
+    {
+      "tier": "Cloud & DevOps",
+      "muggle": "Cloud, containers, CI/CD",
+      "spells": ["AWS", "Google Cloud", "Digital Ocean", "Docker", "CI/CD", "Git"]
+    },
+    {
+      "tier": "Testing & QA",
+      "muggle": "Testing & QA",
+      "spells": ["Jest", "Cypress", "Karma", "xUnit", "Postman"]
+    },
+    {
+      "tier": "Languages",
+      "muggle": "Programming languages",
+      "spells": ["JavaScript", "TypeScript", "Python", "C#", "SQL", "Solidity"]
+    }
+  ],
+
+  "quests": [
+    {
+      "id": "hezky",
+      "name": "Hezky Platform",
+      "muggle": "Pharma telemetry monitoring",
+      "role": "Architect & full-stack developer",
+      "year": "2025 — Present",
+      "blurb": "Architected and shipped a real-time pharma monitoring platform that ingests temperature, humidity and illuminance telemetry across manufacturing floors, in-transit logistics and cold storage. Built interactive dashboards with live truck tracking on maps and a siren-driven alarm workflow so on-call teams hear about excursions the moment they happen.",
+      "problem": "Pharma supply chains lose product when conditions drift even slightly out of range — but the existing tooling buried alerts in dashboards nobody watched.",
+      "did": "Designed the ingestion layer on RabbitMQ + InfluxDB, modelled the time-series schemas, rebuilt the API surface, and replaced polled dashboards with live truck tracking. Then I rewrote the hot-path APIs with cron-driven batch jobs and parallel round-robin processing.",
+      "impact": ["70–80% faster APIs", "Live fleet tracking", "Siren-driven alarms"],
+      "stack": ["Node.js", "Angular", "InfluxDB", "PostgreSQL", "RabbitMQ", "Redis"],
+      "repo": null,
+      "icon": "potion"
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "muggle": "Blockchain certificate platform",
+      "role": "Lead developer · SIH Grand Finalist · IEEE-published",
+      "year": "2023 — 2024",
+      "blurb": "A PDF-based certificate generation and verification platform that puts every document on-chain. Smart contracts deployed via Truffle handle the issuance, a Node.js REST API drives bulk generation and re-issuance, and QR codes let anyone verify a certificate in a single scan.",
+      "problem": "Forged academic and professional certificates are a multi-billion-dollar problem, and most verification still happens by phoning the issuer.",
+      "did": "Wrote the Solidity contracts, the issuer dashboard, and the QR verification flow end-to-end. Co-authored an IEEE paper on the architecture and pitched the work at MIT Jaipur as a Smart India Hackathon Grand Finalist.",
+      "impact": ["80% less fraud", "50% faster processing", "IEEE-published"],
+      "stack": ["Solidity", "Truffle", "Node.js", "React", "MongoDB"],
+      "repo": "https://github.com/karishmarajput/Cloud_6",
+      "icon": "vault"
+    },
+    {
+      "id": "kindnet",
+      "name": "KindNet",
+      "muggle": "AI moderation for chat",
+      "role": "Solo build · ML + full-stack",
+      "year": "2023",
+      "blurb": "A prototype chat platform that intercepts abusive language in real time using an ensemble of deep-learning classifiers. Offensive messages are blocked before they reach the recipient; senders get warnings, and three strikes triggers an automatic temporary block.",
+      "problem": "Cyberbullying erodes online communities, but most moderation is post-hoc — by the time a human reviews a report, the damage is done.",
+      "did": "Built an ensemble of TensorFlow and PyTorch classifiers, wired them into a Node.js + React chat app, and designed the warning + auto-block UX so abusive users disengage themselves without admin intervention.",
+      "impact": ["94% detection accuracy", "Real-time interception", "3-strike auto-block"],
+      "stack": ["Python", "TensorFlow", "PyTorch", "Node.js", "React", "MongoDB"],
+      "repo": "https://github.com/karishmarajput/kindNet",
+      "icon": "shield"
+    },
+    {
+      "id": "mazeo",
+      "name": "Mazeo",
+      "muggle": "Procedural maze generator + DFS solver",
+      "role": "Solo build · learning project",
+      "year": "2022",
+      "blurb": "An interactive web app that procedurally generates mazes and then visualises a depth-first search solving them step-by-step on HTML5 Canvas. Maze size and animation speed are tunable so you can watch the algorithm crawl, sprint, or pause on a single decision.",
+      "problem": "Pathfinding algorithms are easier to feel than to read about — I wanted a sandbox to make DFS legible to a beginner.",
+      "did": "Wrote the generator, the solver, and the canvas renderer in pure vanilla JavaScript. No frameworks, no dependencies — just an excuse to think hard about recursion, animation loops, and rendering performance.",
+      "impact": ["Step-by-step visualisation", "Adjustable speed & size", "Zero dependencies"],
+      "stack": ["JavaScript", "HTML5 Canvas", "CSS"],
+      "repo": "https://github.com/karishmarajput/Mazeo",
+      "icon": "maze"
+    }
+  ],
+
+  "journey": [
+    {
+      "year": "May 2025 — Present",
+      "role": "Full Stack Developer",
+      "org": "Hezky Tech LLP",
+      "house": "Full-time",
+      "points": [
+        "Architected Hezky, a pharma monitoring platform on Node.js, Angular, InfluxDB, PostgreSQL & RabbitMQ — ingesting real-time telemetry across manufacturing, logistics and storage.",
+        "Built end-to-end logistics tracking with live truck maps and automated alarm workflows that surface incidents instantly.",
+        "Optimised backend APIs with cron-driven batches and parallel round-robin processing — cut response times by 70–80%."
+      ]
+    },
+    {
+      "year": "Jul 2024 — Mar 2025",
+      "role": "Full Stack Developer, Trainee Technologist",
+      "org": "nVent Thermal India",
+      "house": "Full-time",
+      "points": [
+        "Shipped features for TracerLync, a large-scale industrial heat-tracing platform using Angular, .NET, Jest, Cypress and Karma.",
+        "Production features improved system performance 20% and lifted end-user usability.",
+        "Partnered with QA, product and backend to triage and resolve critical bugs — improved release stability and cut regressions."
+      ]
+    },
+    {
+      "year": "Jun 2023 — Jul 2023",
+      "role": "Angular Developer, Intern",
+      "org": "ComUnus Technologies",
+      "house": "Internship",
+      "points": [
+        "Integrated REST APIs into an Angular web app, optimising performance and data handling.",
+        "Worked with senior developers on best practices for scalable, maintainable architecture."
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "degree": "B.E. Computer Engineering with Honours in Cyber Security",
+      "school": "Fr. C Rodrigues Institute of Technology, Mumbai University",
+      "span": "2020 — 2024",
+      "grade": "CGPA 9.42 / 10"
+    },
+    {
+      "degree": "Class XII, Science (Maharashtra State Board)",
+      "school": "St. Mary's Multipurpose High School",
+      "span": "2020",
+      "grade": "89.38%"
+    },
+    {
+      "degree": "Class X (CBSE)",
+      "school": "Ryan International School, Sanpada",
+      "span": "2018",
+      "grade": "93.40%"
+    }
+  ],
+
+  "honours": [
+    {
+      "title": "Smart India Hackathon — Grand Finalist",
+      "when": "Dec 2023",
+      "blurb": "Represented project Verifier at MIT Jaipur. Attended the 5-day SIH IDE bootcamp at NIT Goa."
+    },
+    {
+      "title": "IEEE Publication",
+      "when": "Dec 2023",
+      "blurb": "Marksheet Generation and Verification using Blockchain — DOI: 10.1109/ICAST59062.2023.10455038"
+    }
+  ],
+
+  "writing": [
+    {
+      "title": "How I shaved 80% off our API response times",
+      "teaser": "Cron-driven batching, round-robin parallelism, and the database queries I rewrote at Hezky.",
+      "tag": "Performance",
+      "mins": 6,
+      "status": "Draft",
+      "excerpt": [
+        "When I joined Hezky in May 2025, the platform was already in production. Real customers — pharma manufacturers, logistics operators, cold-storage facilities — depended on it to monitor temperature, humidity, and illuminance across every link of their supply chain. The dashboards loaded. The alarms fired. But everything was slow.",
+        "A typical page load took three to four seconds before any data appeared. The hottest endpoint — a real-time fleet view that overlaid truck positions on a map with current sensor readings — could stretch past five. By industry standards that isn't catastrophic. By user-trust standards it's a death sentence. People learned to refresh and step away. They stopped checking the dashboard except when something went wrong, which was exactly the opposite of what we wanted them to do.",
+        "This is the story of how I cut those times by 70–80%. There's no single trick. There were three, applied in order, and the order mattered.",
+        "## Step one — stop computing things you don't need to compute right now.",
+        "The first thing I did was profile. Not micro-benchmarks — proper end-to-end traces, with timing at every layer of the stack. The picture that came back was clear: roughly 60% of the latency budget on the slowest endpoints was going to live aggregations. Every page load was re-summing the last 24 hours of telemetry from scratch. Every page load. For every user.",
+        "The fix was conceptually simple and mechanically annoying. I moved the aggregations into cron jobs running on a tight cadence — every five minutes for the hottest tables, every fifteen for the cooler ones — and wrote the results into materialised views. The page now read from a pre-computed table instead of crunching live. The 24-hour summaries were never more than five minutes stale, which was well within the tolerance window for the kind of supply-chain decisions our users were making. This change alone took the worst endpoints from 4–5 seconds down to about 1.5.",
+        "## Step two — stop doing things sequentially that don't need to be sequential.",
+        "The second slice of time was hiding in something subtler. The read APIs that aggregated data from multiple sources — a few PostgreSQL tables, a couple of InfluxDB ranges, the RabbitMQ status queue — were waiting on each query in series. Each individual query was fast. The composition was slow.",
+        "I rewrote the hot paths to fan out in parallel using a round-robin batcher. Instead of \"query A → wait → query B → wait → query C\", the new pattern was \"kick off A, B, C concurrently, await all\". The batcher prevented us from saturating any single backend by load-balancing requests across connection pools. Crucially, this wasn't a microservices rewrite — just careful use of Promise.all with backpressure. That took the worst endpoints from 1.5 seconds down to about 600ms.",
+        "## Step three — stop asking the database to do work it doesn't want to do.",
+        "The last 200ms came from the database itself. EXPLAIN ANALYZE revealed a handful of queries the optimiser was choosing the wrong plan for — usually because of missing or mis-ordered indexes, occasionally because a CTE was acting as an optimisation barrier when we wanted the planner to push predicates down.",
+        "I added the indexes that were obviously missing. I rewrote a couple of CTEs as subqueries so the planner could inline them. I broke up one particularly nasty query into two simpler ones that ran in parallel via the batcher from step two. The numbers came down to roughly 350–450ms for the worst endpoints — a 70–80% reduction from where we started, depending on which page you measured.",
+        "## What I'd do differently.",
+        "Three things, looking back. I'd profile earlier and more aggressively — we had hunches about where the slowness was, mostly wrong ones, and two days of careful tracing saved weeks of guessing. I'd build the cron + materialised-views pattern as a first-class abstraction rather than as ad-hoc jobs; every new dashboard ended up needing the same pattern, and a small framework would have paid for itself in two months.",
+        "And I'd push harder on the question of which data actually needs to be live. A lot of the latency budget went to fetching things nobody looked at within the freshness window. Honest conversations with product about acceptable staleness are worth their weight in CPU cycles.",
+        "The full write-up — with EXPLAIN plans, the queue topology, and the actual query rewrites — is coming as a longer post. Drop me an owl if you want the early draft."
+      ]
+    },
+    {
+      "title": "Blockchain certificates, demystified",
+      "teaser": "What I learned shipping a Solidity + Truffle PDF verification system — and where blockchain is actually the right answer.",
+      "tag": "Web3",
+      "mins": 8,
+      "status": "Draft",
+      "excerpt": [
+        "Most blockchain projects don't need a blockchain. I'll say that up front because it's the most important sentence in this essay. Verifier — the certificate generation and verification platform I built for my final-year project, presented at the Smart India Hackathon Grand Final at MIT Jaipur, and published in IEEE — did need one. Here's why, and here's what I learned shipping it.",
+        "## The problem.",
+        "Forged academic and professional certificates are a serious, expensive problem. Estimates put global degree fraud in the billions of dollars annually. Verification is mostly manual: an employer calls a university registrar, the registrar checks a record, somebody emails back. It's slow, it doesn't scale, and it concentrates trust in a small number of intermediaries who can be wrong, captured, or simply unreachable on a holiday.",
+        "The properties we actually wanted were: a document existed at a particular point in time; it was signed by a known issuer; and any party — anywhere, at any time, without phoning the issuer — could verify both of the above.",
+        "That's a specific shape. When the trust problem is about an immutable history that needs to be verified by parties who don't trust each other and don't share an authority, a blockchain is genuinely the right tool. Not because it's trendy. Because it solves exactly that problem and almost nothing else solves it as cleanly.",
+        "## The architecture.",
+        "Verifier had four moving parts. First, smart contracts written in Solidity and deployed via Truffle. The contract stored a cryptographic hash of each issued certificate along with the issuer's address, a timestamp, and a small amount of metadata. The actual PDF lived off-chain — only the hash and provenance lived on-chain. This is the standard pattern: chains are bad at storing large blobs, good at storing small commitments.",
+        "Second, a Node.js REST API that exposed two flows. Issuers called POST /certificate to generate a new PDF, hash it, and write the hash to the contract. Verifiers called GET /verify/:hash to look up a hash and confirm it matched a known issuance.",
+        "Third, a React-based issuer dashboard for the institutional side — bulk certificate generation, re-issuance on request, a queue of pending issuances, audit logs of past issuances.",
+        "Fourth, a QR-based verification flow. Every certificate PDF carried a QR code linking to the verifier. Scanning the QR opened a page that pulled the certificate's hash from the PDF, hashed it client-side, queried the contract, and returned a clean yes/no. The whole thing closed the verification loop without anyone needing to phone an issuer.",
+        "## What I learned the hard way.",
+        "The first version of the contract stored too much metadata on-chain. Gas costs ballooned every time a university batch-issued a thousand certificates. I rewrote the contract to store a single root hash per batch plus per-certificate proofs — a Merkle tree, essentially — and batch issuance got an order of magnitude cheaper. This is one of those lessons that's obvious in retrospect: store the minimum on-chain, keep the rest off, use proofs to bridge the two.",
+        "The second thing was the gap between \"the contract works\" and \"the product is shippable\". Smart-contract tooling has gotten dramatically better, but the integration story between contracts, a REST API, and a React frontend is still rougher than the equivalent in a fully off-chain stack. I lost more time than I'd like to admit to ABI mismatches, deployment-environment confusion, and the joy that is asynchronous transaction confirmation.",
+        "The third was about user experience. The first time a non-technical user tried to verify a certificate, they expected it to feel like checking a tracking number — paste an ID, get an answer. The blockchain part was an implementation detail they didn't and shouldn't care about. The product team's job is to hide the blockchain. The blockchain's job is to make the trust math work behind the curtain.",
+        "## What didn't need to be on-chain.",
+        "Plenty of things, it turned out. The issuer dashboard didn't need to be on-chain. The PDF templating, batch queueing, regeneration flow — all off-chain, all conventional. Audit logs of \"who pressed the issue button\" didn't need to be on-chain either; an off-chain audit table is fine for that. The only thing that genuinely needed the chain was the certificate hash and its issuer signature.",
+        "This is the question I'd push on anyone considering a blockchain project: walk through every component and ask \"what specific trust property would I lose if this lived in a Postgres table?\" If the answer is \"nothing meaningful\", that piece doesn't need to be on-chain.",
+        "## Where blockchain is the right answer.",
+        "A short list, based on what I learned shipping Verifier: the trust problem is fundamentally about a public, tamper-evident history; the parties checking the history don't trust each other and don't share an authority; the data being committed is small and the rate of commits is low or batched; and the cost of being wrong is high enough to justify the integration overhead.",
+        "Certificate verification ticked all four boxes. Most product ideas I've heard pitched as \"blockchain for X\" tick zero or one. The full write-up will include code snippets, the Merkle tree design, the Truffle config, and the verification page's React component. Owl me if you want the draft."
+      ]
+    },
+    {
+      "title": "Two years in: full-stack lessons I wish I'd known on day one",
+      "teaser": "Clean architecture, end-to-end ownership, and why Cypress saved my weekends.",
+      "tag": "Career",
+      "mins": 5,
+      "status": "Draft",
+      "excerpt": [
+        "I'm two years into shipping production software. Three companies — ComUnus as an intern, nVent Thermal as a trainee technologist, Hezky as a full-stack engineer. Three different stacks, three different industries, three different team sizes. Here is the short list of things that, if I could go back to my first day, I'd tell myself.",
+        "## Clean architecture is a posture, not a pattern.",
+        "For my first six months, I thought \"clean architecture\" meant a specific layering of folders — controllers, services, repositories, entities. I'd read the book. I'd seen the diagrams. I would have argued, with some confidence, that a well-organised project looks a particular way.",
+        "What I now believe is that clean architecture is mostly about respect for the seams. The seams are the places where intent meets implementation — the boundary between \"what we're doing\" and \"how we're doing it\". Code is clean when those seams are honest: the controller doesn't know which database is underneath, the database doesn't know what shape the response payload takes, the business logic doesn't know whether it's being called from a CLI or an HTTP request.",
+        "You can write code with this posture in almost any folder structure. You can violate it in a textbook-perfect one. The folders are the easy part. The seams are the work.",
+        "## End-to-end ownership beats specialisation, until it doesn't.",
+        "In a small team, the engineer who can ship a feature from \"user clicks a button\" all the way to \"row appears in a database\" — without handing off — is worth more than two engineers who each own half. End-to-end ownership cuts coordination costs, eliminates the \"it works on my machine\" gap between layers, and forces you to actually understand the whole pipeline.",
+        "For about eighteen months, I was that engineer at every job I had. I'd write the React component, the API endpoint, the database migration, and the test. Cross-functional collaboration at a small company is mostly that.",
+        "The flip side: at a certain scale, you stop being able to be the world-class person at every layer. The right answer changes. Specialisation becomes valuable again — not because end-to-end ownership stops mattering, but because the depth of the problem at each layer starts to exceed what one person can carry. Knowing when you've hit that scale is its own skill.",
+        "## A good test suite is a calm Friday.",
+        "This is the one I'd tattoo on past-me's forearm if I could.",
+        "At nVent I shipped features for TracerLync, a large-scale industrial heat-tracing platform. It had a serious Cypress and Jest suite. I didn't write most of it, but I added to it constantly, and twice I refused to ship a feature because I couldn't write a test that exercised it cleanly. Both times, the inability to write the test was a real signal — the feature had a coupling problem that would have bitten us in production.",
+        "Tests, written well, are a forcing function for clarity. They make you say out loud what your code is supposed to do. If you can't say it cleanly, that's information about the code, not the test.",
+        "The other thing tests do is let you sleep. The most concrete career advantage I've gotten from tests isn't catching bugs — it's the calm. On a team that ships fast, the engineer who isn't terrified to deploy on a Friday is the engineer who gets trusted with the bigger work.",
+        "## Write the post-mortem first.",
+        "When I was hunting down a critical production bug at Hezky a few months ago, a senior engineer suggested I write the post-mortem before I had the fix. Just the bones — what went wrong, what we know, what we don't, what we'll need to do once we have the fix. The act of writing it organised my thinking. I found the bug an hour later, mostly because the post-mortem had named the right questions.",
+        "I'm not consistent about this. But every time I do it, it works. The longer version of this essay — with concrete examples from each job — is coming. Owl me if you want the draft."
+      ]
+    }
+  ],
+
+  "glossary": {
+    "Spellbook": "Skills & technical stack",
+    "Quests": "Notable projects",
+    "Notable Spells Cast": "Notable projects",
+    "Journey": "Work experience",
+    "Owl Post": "Contact",
+    "Send an Owl": "Send a message / get in touch",
+    "Honours": "Awards & recognition",
+    "The Order of Code": "Personal motto / tagline",
+    "Restricted Section": "Writing & blog",
+    "Pensieve": "Project case studies",
+    "Marauder's Map": "Map of recent projects",
+    "Charms": "Frontend frameworks & UI",
+    "Conjuring": "Backend & APIs",
+    "Divination": "Databases & data layer",
+    "Apparition": "Cloud, containers & deploy",
+    "Defence": "Testing & QA",
+    "Ancient Runes": "Programming languages",
+    "Pedigree": "Background & education",
+    "Sorting Hat": "Quick personality quiz",
+    "Hogwarts": "Where the metaphor lives",
+    "Gringotts Vault": "Blockchain certificate project",
+    "Defence Tower": "AI moderation project",
+    "Triwizard Labyrinth": "Maze generator project",
+    "Apothecary Lab": "Pharma monitoring platform"
+  }
+}
