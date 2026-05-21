@@ -18,6 +18,9 @@ export default function Honours() {
               <div className="hon-card__when">{h.when}</div>
               <div className="hon-card__title">{h.title}</div>
               <p className="hon-card__blurb">{h.blurb}</p>
+              {h.link && (
+                <a className="hon-card__link" href={h.link} target="_blank" rel="noreferrer">View publication →</a>
+              )}
             </article>
           ))}
         </div>

@@ -12,7 +12,7 @@
   "stats": [
     { "n": "2",    "label": "Years shipping production code" },
     { "n": "70–80%","label": "API response-time reduction" },
-    { "n": "94%",   "label": "ML moderation accuracy (KindNet)" },
+    { "n": "9.42%",   "label": "CGPA in B.E. Computer Engineering with Honours in Cyber Security" },
     { "n": "1",     "label": "Paper published in IEEE" }
   ],
 
@@ -20,32 +20,32 @@
     {
       "tier": "Frontend",
       "muggle": "Frontend frameworks & UI",
-      "spells": ["Angular", "React", "RxJS", "TypeScript", "HTML", "CSS"]
+      "spells": ["Angular", "React", "HTML", "CSS"]
     },
     {
       "tier": "Backend",
       "muggle": "Backend & APIs",
-      "spells": ["Node.js", "Express", ".NET", "C#", "REST APIs", "Microservices"]
+      "spells": ["Node.js", "Express", ".NET", "REST APIs", "Microservices"]
     },
     {
       "tier": "Databases & Data",
       "muggle": "Databases & messaging",
-      "spells": ["PostgreSQL", "MongoDB", "InfluxDB", "RabbitMQ", "SQL"]
+      "spells": ["PostgreSQL", "MongoDB", "InfluxDB", "RabbitMQ", "Redis"]
     },
     {
-      "tier": "Cloud & DevOps",
+      "tier": "Cloud & Tools",
       "muggle": "Cloud, containers, CI/CD",
-      "spells": ["AWS", "Google Cloud", "Digital Ocean", "Docker", "CI/CD", "Git"]
+      "spells": ["AWS", "Google Cloud", "Digital Ocean", "CI/CD", "Git"]
     },
     {
       "tier": "Testing & QA",
       "muggle": "Testing & QA",
-      "spells": ["Jest", "Cypress", "Karma", "xUnit", "Postman"]
+      "spells": ["Jest", "Cypress", "Karma", "xUnit"]
     },
     {
       "tier": "Languages",
       "muggle": "Programming languages",
-      "spells": ["JavaScript", "TypeScript", "Python", "C#", "SQL", "Solidity"]
+      "spells": ["JavaScript", "TypeScript", "Python", "C#", "SQL"]
     }
   ],
 
@@ -91,6 +91,20 @@
       "stack": ["Python", "TensorFlow", "PyTorch", "Node.js", "React", "MongoDB"],
       "repo": "https://github.com/karishmarajput/kindNet",
       "icon": "shield"
+    },
+    {
+      "id": "etamax",
+      "name": "Etamax Fest Portal",
+      "muggle": "College fest event registration & booking",
+      "role": "Team build · full-stack",
+      "year": "2023",
+      "blurb": "A full event registration platform built for our college fest. Students browse events, add them to a cart, and confirm seats on payment — with hard rules preventing schedule clashes and enforcing a mix of cultural and technical events. The admin panel lets the management team view live seat counts and manually confirm bookings.",
+      "problem": "Managing hundreds of students registering for dozens of concurrent fest events — with slot limits, overlap rules, and a mix-of-events requirement — was a spreadsheet nightmare for the organising team.",
+      "did": "Built a client site for students to browse available seats and manage their cart, and an admin panel for the management team to oversee bookings and confirm slots. Enforced no-overlap validation and cultural/technical event quotas server-side. Seat count decrements only on payment confirmation, keeping inventory accurate.",
+      "impact": ["Clash-free scheduling enforced", "Live seat availability", "Admin panel for manual confirmations"],
+      "stack": ["Django", "Next JS", "SQLite"],
+      "repo": "https://github.com/karishmarajput/etamax2023",
+      "icon": "vault"
     },
     {
       "id": "mazeo",
@@ -168,12 +182,18 @@
     {
       "title": "Smart India Hackathon — Grand Finalist",
       "when": "Dec 2023",
-      "blurb": "Represented project Verifier at MIT Jaipur. Attended the 5-day SIH IDE bootcamp at NIT Goa."
+      "blurb": "Represented project Verifier at MIT Jaipur. Awarded as Grand Finalist."
     },
     {
       "title": "IEEE Publication",
       "when": "Dec 2023",
-      "blurb": "Marksheet Generation and Verification using Blockchain — DOI: 10.1109/ICAST59062.2023.10455038"
+      "blurb": "Marksheet Generation and Verification using Blockchain — DOI: 10.1109/ICAST59062.2023.10455038",
+      "link": "https://ieeexplore.ieee.org/document/10455038/"
+    },
+    {
+      "title": "SIH IDE Bootcamp NIT Goa",
+      "when": "Aug 2024",
+      "blurb": "Attended the 5-day SIH IDE bootcamp at NIT Goa. Learned about the SIH IDE bootcamp at NIT Goa."
     }
   ],
 

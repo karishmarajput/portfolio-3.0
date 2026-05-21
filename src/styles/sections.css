@@ -143,8 +143,8 @@
 /* ── WIZARD CUTOUT ──────────────────────────────────────────── */
 .hero__wizard {
   position: absolute;
-  left: clamp(80px, 10vw, 160px);
-  bottom: 140px;
+  left: clamp(100px, 12vw, 200px);
+  bottom: 280px;
   height: min(50vh, 380px);
   width: auto;
   pointer-events: none;
@@ -1181,6 +1181,15 @@
   color: var(--ink-dim);
   font-size: 14px;
   line-height: 1.55;
+}
+.hon-card__link {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: var(--display);
+  font-size: 13px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--gold);
 }
 
 /* ── WRITING ────────────────────────────────────────────────── */
